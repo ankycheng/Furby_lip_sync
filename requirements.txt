@@ -1,0 +1,13 @@
+# Furby Lip Sync Controller Dependencies
+gtts>=2.3.0           # Google Text-to-Speech (for furby_speak.py)
+pydub>=0.25.0         # Audio processing (for furby_speak.py)
+pyserial>=3.5         # Serial communication with Arduino
+numpy>=1.21.0         # Audio analysis
+audioop-lts>=0.2.2    # Python 3.13+ compatibility for pydub
+sounddevice>=0.4.0    # Real-time audio capture (for furby_realtime.py)
+
+# Note: You also need ffmpeg installed on your system:
+# macOS:   brew install ffmpeg
+# Ubuntu:  sudo apt-get install ffmpeg
+# Windows: Download from https://ffmpeg.org/
+
